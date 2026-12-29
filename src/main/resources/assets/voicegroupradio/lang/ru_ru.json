@@ -1,0 +1,5 @@
+{
+  "item.voicegroupradio.group_radio": "Рация",
+  "message.voicegroupradio.required": "Для групп нужна рация в хотбаре",
+  "message.voicegroupradio.removed": "Вы вышли из группы: рации нет в хотбаре"
+}
