@@ -2,8 +2,10 @@ package com.example.voicegroupradio;
 
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
+import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.neoforge.common.NeoForge;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.event.tick.PlayerTickEvent;
@@ -24,6 +26,9 @@ public class VoiceGroupRadio {
         ITEMS.register(modBus);
         modBus.addListener(this::addToCreativeTab);
         NeoForge.EVENT_BUS.addListener((PlayerTickEvent.Post event) -> GroupAccess.onPlayerTick(event.getEntity()));
+        if (FMLEnvironment.dist == Dist.CLIENT) {
+            ClientGroupLock.register();
+        }
     }
 
     private void addToCreativeTab(BuildCreativeModeTabContentsEvent event) {
