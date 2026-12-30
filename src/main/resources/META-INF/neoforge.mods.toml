@@ -28,3 +28,10 @@ type = "required"
 versionRange = "[1.21.1-2.5.0,)"
 ordering = "AFTER"
 side = "BOTH"
+
+# Нужен для крафта рации
+[[dependencies.voicegroupradio]]
+modId = "create"
+type = "required"
+ordering = "NONE"
+side = "BOTH"

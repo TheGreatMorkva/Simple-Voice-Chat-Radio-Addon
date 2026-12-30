@@ -1,11 +1,11 @@
 {
   "type": "minecraft:crafting_shaped",
   "category": "equipment",
-  "pattern": [" C ", "IRI", "III"],
+  "pattern": [" T ", "ABA", "BAB"],
   "key": {
-    "C": { "item": "minecraft:copper_ingot" },
-    "I": { "item": "minecraft:iron_ingot" },
-    "R": { "item": "minecraft:redstone" }
+    "T": { "item": "create:transmitter" },
+    "A": { "item": "create:andesite_alloy" },
+    "B": { "item": "minecraft:stone_button" }
   },
   "result": { "id": "voicegroupradio:group_radio", "count": 1 }
 }
